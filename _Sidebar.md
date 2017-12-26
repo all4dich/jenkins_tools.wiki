@@ -1,3 +1,0 @@
-Jenkins Build Pipeline
-
-test* 
